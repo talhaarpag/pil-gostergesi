@@ -1,0 +1,10 @@
+# derleme çıktıları
+*.exe
+*.rar
+*.zip
+
+# yerel dosyalar
+yedek/
+rapor/
+plan.md
+tasarim.md
